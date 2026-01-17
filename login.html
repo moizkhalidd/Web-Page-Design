@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>CourseBinge</title>
+    <link rel="stylesheet" href="login.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css"
+        integrity="sha512-z3gLpd7yknf1YoNbCzqRKc4qyor8gaKU1qmn+CShxbuBusANI9QpRohGBreCFkKxLhei6S9CQXFEbbKuqLg0DA=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+
+<body>
+    <nav>
+        <!--Navigation Bar-->
+        <div class="Logo2">
+            <p>CourseBinge</p>
+        </div>
+        <ul>
+            <li><a href="main.html">Home</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+            <li><a href="top.html">Top Courses</a></li>
+            <li><a href="about.html">About</a></li>
+        </ul>
+    </nav>
+    <div class="image">     <!--Background image-->
+        <div class="display-box">      <!--Box of login and sign up-->
+            <div class="buttonb">
+                <div id="btn"></div>
+                <button type="button" class="buttonbox" onclick="login()">Log In</button>
+                <button type="button" class="buttonbox" onclick="register()">Sign In</button>
+            </div>  <!--Icon images-->
+            <div class="social">
+                <img src="fb.jpg">
+                <img src="google.png">
+                <img src="insta.jpg">
+            </div>
+            <form id="login" class="input">  <!--login display box-->
+                <input type="text" class="inputf" placeholder="User name" required>
+                <input type="text" class="inputf" placeholder="Password" required>
+                <input type="checkbox" class="checkit"><span>Remember Password</span>
+                <button type="submit" class="submit"><a href="main.html">Log In</a></button>
+            </form>
+            <form id="register" class="input">  <!--Sign up display box-->
+                <input type="text" class="inputf" placeholder="Name" required>
+                <input type="email" class="inputf" placeholder="Email address" required>
+                <input type="text" class="inputf" placeholder="Password" required>
+                <input type="checkbox" class="checkit"><span>I agree to the terms & conditions</span>
+                <button type="submit" class="submit"><a href="main.html">Register</a></button>
+            </form>
+        </div>
+    </div>
+    <script>   <!--For smooth transition from login to sign up-->
+        var x = document.getElementById("login");
+        var y = document.getElementById("register");
+        var z = document.getElementById("btn");
+
+        function register() {  
+            x.style.left = "-400px";
+            y.style.left = "50px";
+            z.style.left = "110px";
+        }
+        function login() {
+            x.style.left = "50px";
+            y.style.left = "450px";
+            z.style.left = "0px";
+        }
+    </script>
+       <!--Footer-->
+    <div class="footer">
+        <div class="icons"><!--Footer images-->
+            <a href="contact.html"><i class="fa-brands fa-facebook "></i></a>
+            <a href="contact.html"><i class="fa-brands fa-facebook-messenger"></i></a>
+            <a href="contact.html"><i class="fa-brands fa-instagram"></i></a>
+            <a href="contact.html"><i class="fa-brands fa-twitter"></i></a>
+
+        </div>
+        <div class="footnav">  
+            <ul><!--Footer buttons to link -->
+                <a href="main.html">Home</a>
+                <a href="buy.html">New</a>
+                <a href="about.html">About</a>
+                <a href="contact.html">Contact us</a>
+                <a href="about.html">Our team</a>
+            </ul>
+        </div>
+        <div class="bottom">
+            <p class="h">Copyright &copy;2023 designed by Team CourseBinge</p>
+        </div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,226 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+
+}
+.top{
+    width: 80%;
+    margin: auto;
+    text-align: center;
+    padding-top: 50px;
+    padding-right: 10px;
+    
+}
+.top-col1{
+    flex-basis: 32%;
+    border-radius: 10px;
+    margin-bottom: 30px;
+    position: relative;
+    overflow: hidden;
+    margin-left: 0%;
+    display: inline-block;
+    margin-top: 10%;
+    left: 0%;
+}
+.top-col img{
+    width: 300px;
+    height: 350px;
+}
+.layer{
+    background: transparent;
+    height: 100%;
+    width: 100%;
+    position: absolute;
+    top: 0;
+    left: 0;
+    transition: ea0.5s;
+}
+.layer:hover{
+    background: rgba(97, 97, 168, 0.7);
+}
+.top-col2{
+    flex-basis: 32%;
+    border-radius: 10px;
+    margin-bottom: 30px;
+    position: relative;
+    overflow: hidden;
+    margin-left: 0%;
+    display: inline-block;
+    margin-top: 10%;
+    left: 0%;
+    margin-right: 5%;
+    margin-left: 5%;
+}
+.top-col3{
+    flex-basis: 32%;
+    border-radius: 10px;
+    margin-bottom: 30px;
+    position: relative;
+    overflow: hidden;
+    margin-left: 0%;
+    display: inline-block;
+    margin-top: 10%;
+    left: 0%;
+}
+.top-col1 img{
+    width: 300px;
+    height: 350px;
+    border-radius: 10px;
+}
+.top-col2 img{
+    width: 300px;
+    height: 350px;
+    border-radius: 10px;
+}
+.top-col3 img{
+    width: 300px;
+    height: 350px;
+    border-radius: 10px;
+}
+h3{
+    font-size: 40px;
+    font-weight: bold;
+}
+h4{
+    font-size: 40px;
+    font-weight: bold;
+}
+h5{
+    font-size: 40px;
+    font-weight: bold;
+}
+nav{
+    width: 100%;
+    height: 75px;
+    padding: 0 100px;
+    position: relative;
+    background-image: linear-gradient(to right,rgba(28,0,181,0.3),rgb(100, 100, 135),whitesmoke);
+    line-height: 75px;
+  }
+  nav .Logo2 p{
+    font-size: 30px;
+    font-weight: bold;
+    float: left;
+    color: white;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    cursor: pointer;
+  }
+  nav ul{
+    float: right;
+  
+  }
+  nav li{
+    display: inline-block;
+    list-style: none;
+  }
+  nav li a {
+    font-size: 18px;
+    text-transform: uppercase;
+    padding: 0px 25px;
+    color: white;
+    text-decoration: none;
+  }
+  nav li a:hover{
+    color: rgb(0, 0, 0);
+    transition: all 0.4s ease 0s;
+  }
+.top{
+    width: 100%;
+    height: auto;
+    background: url(unipic5.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+}
+.top h1{
+    font-size: 60px;
+}
+
+
+
+
+
+.footer{
+    background-color:  rgb(100, 100, 135);
+    width: 100%;
+    padding-top: 20px;
+    
+  }
+  .icons{
+    display: flex;
+    justify-content: center;
+  }
+  .icons a{
+    text-decoration: none;
+    padding: 10px;
+    background-color: white;
+    margin: 10px;
+    border-radius: 50%;
+    height: auto;
+  }
+  .icons a i{
+    font-size: 20px;
+    color: black;
+    opacity: 0.9;
+  }
+  .icons a:hover{
+    background-color: #111;
+    transition: 0.5s;
+  }
+  .icons a:hover i{
+    background-color: #ffffff;
+    transition: 0.5s;
+  }
+  .footnav{
+    margin: 30px 0;
+  }
+  .footnav ul{
+    display: flex;
+    justify-content: center;
+    text-decoration: none;
+    text-transform: capitalize  ;
+  }
+  .footnav ul a{
+    color: #ffffff;
+    margin: 20px;
+    text-decoration: none;
+    font-size: 20px;
+    opacity: 0.7;
+    transition: 0.5s;
+  }
+  .footnav ul  a:hover{
+    opacity: 1;
+  }
+  
+  .footer .bottom{
+    background-color:  rgb(77, 77, 104);
+    padding: 20px;
+    text-align: center;
+    margin: 0;
+  }
+  .bottom p{
+    color: white;
+    width: 100%;
+    margin: 0;
+  }
+  .designer{
+    opacity: 0.7;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    font-weight: 400;
+    margin: 0 5px;
+  }
+  @media (max-width: 700px){
+    .footnav ul{
+        flex-direction: column;
+    }
+    .footnav ul li{
+        width: 100%;
+        text-align: center;
+        margin: 10px;
+  
+    }
+  }

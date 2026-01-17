@@ -1,0 +1,234 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+nav {
+  width: 100%;
+  height: 75px;
+  padding: 0 100px;
+  position: relative;
+  background-image: linear-gradient(to right, rgba(28, 0, 181, 0.3), rgb(100, 100, 135), whitesmoke);
+  line-height: 75px;
+}
+
+nav .Logo2 p {
+  font-size: 30px;
+  font-weight: bold;
+  float: left;
+  color: white;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  cursor: pointer;
+}
+
+nav ul {
+  float: right;
+}
+
+nav li {
+  display: inline-block;
+  list-style: none;
+}
+
+nav li a {
+  font-size: 18px;
+  text-transform: uppercase;
+  padding: 0px 35px;
+  color: white;
+  text-decoration: none;
+}
+nav li a:hover {
+  color: rgb(0, 0, 0);
+  transition: all 0.4s ease 0s;
+}
+
+.image1 {
+  height: 100%;
+  width: 100%;
+  background-image: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)), url(uni.jpg);
+  background-position: center;
+  background-size: cover;
+  position: absolute;
+}
+
+.row {
+  display: inline-flex;
+  height: 88%;
+  align-items: center;
+  margin-left: 5%;
+}
+
+.col {
+  flex-basis: 50%;
+}
+
+h {
+  font-size: 60px;
+  color: white;
+}
+
+h1 {
+  font-size: 18px;
+  color: white;
+  font-weight: lighter;
+  line-height: 20px;
+}
+
+button {
+  outline: none;
+  width: 180px;
+  padding: 12px 0;
+  font-size: 12px;
+  color: aliceblue;
+  margin-top: 30px;
+  background: transparent;
+  cursor: pointer;
+  border-radius: 20px;
+}
+
+button:hover {
+  color: black;
+  background: linear-gradient(to right, rgba(28, 0, 181, 0.3), rgb(100, 100, 135), whitesmoke);
+  transition: all 0.4s ease-in-out 0s;
+}
+
+.course {
+  width: 250px;
+  height: 230px;
+  display: inline-block;
+  border-radius: 10px;
+  padding: 15px 25px;
+  cursor: pointer;
+  box-sizing: border-box;
+  margin: 10px 15px;
+  background-position: center;
+  background-size: cover;
+  color: black;
+  background-color: transparent;
+  transition: transform 0.5s;
+}
+
+.course1 {
+  background-image: url(c==.webp);
+  
+}
+
+.course2 {
+  background-image: url(Python.png);
+  
+}
+
+.course3 {
+  background-image: url(java1.jpg);
+}
+
+.course4 {
+  background-image: url(html33.png);
+}
+
+.course:hover {
+  transform: translateY(-15px);
+}
+.btn a{
+  text-decoration: none;
+  cursor: pointer;
+  box-sizing: border-box;
+  margin: 10px 15px;
+  background-position: center;
+  background-size: cover;
+  color: white;
+  background-color: transparent;
+  transition: transform 0.5s;
+}
+
+
+
+
+
+
+.footer{
+  background-color:  rgb(100, 100, 135);
+  width: 100%;
+  padding-top: 20px;
+  margin-top: 570px;
+  position: absolute;
+}
+.icons{
+  display: flex;
+  justify-content: center;
+}
+.icons a{
+  text-decoration: none;
+  padding: 10px;
+  background-color: white;
+  margin: 10px;
+  border-radius: 50%;
+  height: auto;
+}
+.icons a i{
+  font-size: 20px;
+  color: black;
+  opacity: 0.9;
+}
+.icons a:hover{
+  background-color: #111;
+  transition: 0.5s;
+}
+.icons a:hover i{
+  background-color: #ffffff;
+  transition: 0.5s;
+}
+.footnav{
+  margin: 30px 0;
+}
+.footnav ul{
+  display: flex;
+  justify-content: center;
+  text-decoration: none;
+  text-transform: capitalize  ;
+}
+.footnav ul a{
+  color: #ffffff;
+  margin: 20px;
+  text-decoration: none;
+  font-size: 20px;
+  opacity: 0.7;
+  transition: 0.5s;
+}
+.footnav ul  a:hover{
+  opacity: 1;
+}
+
+.footer .bottom{
+  background-color:  rgb(77, 77, 104);
+  padding: 20px;
+  text-align: center;
+  margin: 0;
+}
+.bottom p{
+  color: white;
+  width: 100%;
+  margin: 0;
+}
+.designer{
+  opacity: 0.7;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  font-weight: 400;
+  margin: 0 5px;
+}
+@media (max-width: 700px){
+  .footnav ul{
+      flex-direction: column;
+  }
+  .footnav ul li{
+      width: 100%;
+      text-align: center;
+      margin: 10px;
+
+  }
+}
+

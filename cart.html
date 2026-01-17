@@ -1,0 +1,358 @@
+<html>
+<title>Cart</title>
+<link rel="stylesheet" href="cart.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css"
+    integrity="sha512-z3gLpd7yknf1YoNbCzqRKc4qyor8gaKU1qmn+CShxbuBusANI9QpRohGBreCFkKxLhei6S9CQXFEbbKuqLg0DA=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<nav>
+    <div class="Logo2">                                         <!--for navigation bar-->
+        <p>CourseBinge</p>
+    </div>
+    <ul>
+        <li><a href="main.html">Home</a></li>
+        <li><a href="contact.html">Contact Us</a></li>
+        <li><a href="top.html">Top Courses</a></li>
+        <li><a href="about.html">About</a></li>
+    </ul>
+</nav>
+
+
+
+
+
+<body>
+    <div class="main">                                       <!--for main heading-->
+        <div class="heading">
+            <h>Shopping Cart</h>
+        </div>
+
+        <div class="cart">
+            <table>
+                <thead>
+                    <tr>
+
+                        <td>Image</td>                             <!--for cart heading-->
+                        <td>Product</td>
+                        <td>Price (Rs.)</td>
+                        <td>Quantity</td>
+                        <td>Total (Rs.)</td>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+
+                        <td><img src="c==.webp">                                                <!--for row1-->
+                        </td>
+                        <td>
+                            <h1>C++</h1>
+                        </td>
+                        <td>
+                            <h1 id="price1"></h1>
+                        </td>
+                        <td><input class="input" value="0" min="0" max="5" type="number" id="qty1"></td>
+                        <td>
+                            <h1 id="total1"></h1>
+                        </td>
+                    </tr>
+
+
+                    <tr>
+
+                        <td><img src="c.jpg">                                           <!--for row2-->
+                        </td>
+                        <td>
+                            <h1>C#</h1>
+                        </td>
+                        <td>
+                            <h1 id="price2"></h1>
+                        </td>
+                        <td><input class="input" value="0" min="0" max="5" type="number" id="qty2"></td>
+                        <td>
+                            <h1 id="total2"></h1>
+                        </td>
+                    </tr>
+
+                    <tr>
+
+                        <td><img src="JS.jpg">                                   <!--for row3-->
+                        </td>
+                        <td>
+                            <h1>Java Script</h1>
+                        </td>
+                        <td>
+                            <h1 id="price3"></h1>
+                        </td>
+                        <td><input class="input" value="0" min="0" max="5" type="number" id="qty3"></td>
+                        <td>
+                            <h1 id="total3"></h1>
+                        </td>
+                    </tr>
+
+                    <tr>
+
+                        <td><img src="html.jpg">                             <!--for row4-->
+                        </td>
+                        <td>
+                            <h1>HTML</h1>
+                        </td>
+                        <td>
+                            <h1 id="price4"></h1>
+                        </td>
+                        <td><input class="input" value="0" min="0" max="5" type="number" id="qty4"></td>
+                        <td>
+                            <h1 id="total4"></h1>
+                        </td>
+                    </tr>
+
+                    <tr>
+
+                        <td><img src="Python.png">                             <!--for row5-->
+                        </td>
+                        <td>
+                            <h1>Python</h1>
+                        </td>
+                        <td>
+                            <h1 id="price5"></h1>
+                        </td>
+                        <td><input class="input" value="0" min="0" max="5" type="number" id="qty5"></td>
+                        <td>
+                            <h1 id="total5"></h1>
+                        </td>
+                    </tr>
+
+                    <tr>
+
+                        <td><img src="vb.png.png">                         <!--for row6-->
+                        </td>
+                        <td>
+                            <h1>Visual Basic</h1>
+                        </td>
+                        <td>
+                            <h1 id="price6"></h1>
+                        </td>
+                        <td><input class="input" value="0" min="0" max="5" type="number" id="qty6"></td>
+                        <td>
+                            <h1 id="total6"></h1>
+                        </td>
+                    </tr>
+
+                    <tr>
+
+                        <td><img src="css.jpg">                                 <!--for row7-->
+                        </td>
+                        <td>
+                            <h1>CSS</h1>
+                        </td>
+                        <td>
+                            <h1 id="price7"></h1>
+                        </td>
+                        <td><input class="input" value="0" min="0" max="5" type="number" id="qty7"></td>
+                        <td>
+                            <h1 id="total7"></h1>
+                        </td>
+                    </tr>
+
+                    <tr>
+
+                        <td><img src="boot.jpg">                               <!--for row8-->
+                        </td>
+                        <td>
+                            <h1>BootStrap</h1>
+                        </td>
+                        <td>
+                            <h1 id="price8"></h1>
+                        </td>
+                        <td><input class="input" value="0" min="0" max="5" type="number" id="qty8"></td>
+                        <td>
+                            <h1 id="total8"></h1>
+                        </td>
+                    </tr>
+
+
+                </tbody>
+            </table>
+        </div>
+
+
+        <div id="bottom" class="cart">
+            <div class="row">
+
+
+
+                <div class="coupon2">
+                    <h1>Cart Total</h1>
+                    <div class="total">
+                        <h3>Subtotal (Rs.)</h3>
+                        <p id="subtotal"></p>                                  <!--for subtotal-->
+                    </div>
+                    <div class="total">
+                        <h3>Tax (Rs.)</h3>
+                        <p>6000</p>
+                    </div>
+                    <hr>
+                    <br>
+                    <div class="total">
+                        <h3>Total (Rs.)</h3>
+                        <p id="finaltotal"></p>
+                    </div>
+                    <button class="button"><a href="gateway.html">Confirm</a></button>
+                </div>
+            </div>
+        </div>
+
+        <!--java script used for calculation-->
+        <script>
+            document.getElementById("price1").innerHTML = 10000;
+            document.getElementById("total1").innerHTML = 0;
+            document.getElementById("price2").innerHTML = 10000;
+            document.getElementById("total2").innerHTML = 0;
+            document.getElementById("price3").innerHTML = 8000;                        
+            document.getElementById("total3").innerHTML = 0;
+            document.getElementById("price4").innerHTML = 8000;
+            document.getElementById("total4").innerHTML = 0;
+            document.getElementById("price5").innerHTML = 11000;
+            document.getElementById("total5").innerHTML = 0;
+            document.getElementById("price6").innerHTML = 11000;
+            document.getElementById("total6").innerHTML = 0;
+            document.getElementById("price7").innerHTML = 8000;
+            document.getElementById("total7").innerHTML = 0;
+            document.getElementById("price8").innerHTML = 8000;
+            document.getElementById("total8").innerHTML = 0;
+            document.getElementById("subtotal").innerHTML = 0;
+            document.getElementById("finaltotal").innerHTML = 0;
+
+            function calculateTotal1() {
+                var price = parseInt(document.getElementById("price1").innerHTML);
+                var quantity = parseInt(document.getElementById("qty1").value);
+                document.getElementById("total1").innerHTML = quantity * price;
+            }
+
+            function calculateTotal2() {
+                var price = parseInt(document.getElementById("price2").innerHTML);
+                var quantity = parseInt(document.getElementById("qty2").value);
+                document.getElementById("total2").innerHTML = quantity * price;
+            }
+            function calculateTotal3() {
+                var price = parseInt(document.getElementById("price3").innerHTML);
+                var quantity = parseInt(document.getElementById("qty3").value);
+                document.getElementById("total3").innerHTML = quantity * price;
+            }
+            function calculateTotal4() {
+                var price = parseInt(document.getElementById("price4").innerHTML);
+                var quantity = parseInt(document.getElementById("qty4").value);
+                document.getElementById("total4").innerHTML = quantity * price;
+            }
+            function calculateTotal5() {
+                var price = parseInt(document.getElementById("price5").innerHTML);
+                var quantity = parseInt(document.getElementById("qty5").value);
+                document.getElementById("total5").innerHTML = quantity * price;
+            }
+            function calculateTotal6() {
+                var price = parseInt(document.getElementById("price6").innerHTML);
+                var quantity = parseInt(document.getElementById("qty6").value);
+                document.getElementById("total6").innerHTML = quantity * price;
+            }
+            function calculateTotal7() {
+                var price = parseInt(document.getElementById("price7").innerHTML);
+                var quantity = parseInt(document.getElementById("qty7").value);
+                document.getElementById("total7").innerHTML = quantity * price;
+            }
+            function calculateTotal8() {
+                var price = parseInt(document.getElementById("price8").innerHTML);
+                var quantity = parseInt(document.getElementById("qty8").value);
+                document.getElementById("total8").innerHTML = quantity * price;
+            }
+
+
+
+            function calculateSubTotal() {
+                var total1 = parseInt(document.getElementById("total1").innerHTML);
+                var total2 = parseInt(document.getElementById("total2").innerHTML);
+                var total3 = parseInt(document.getElementById("total3").innerHTML);
+                var total4 = parseInt(document.getElementById("total4").innerHTML);
+                var total5 = parseInt(document.getElementById("total5").innerHTML);
+                var total6 = parseInt(document.getElementById("total6").innerHTML);
+                var total7 = parseInt(document.getElementById("total7").innerHTML);
+                var total8 = parseInt(document.getElementById("total8").innerHTML);
+
+                document.getElementById("subtotal").innerHTML = total1 + total2 + total3 + total4 + total5 + total6 + total7 + total8;
+
+                var subTotal = parseInt(document.getElementById("subtotal").innerHTML);
+
+                document.getElementById("finaltotal").innerHTML = subTotal > 0 ? subTotal + 6000 : 0;
+
+            }
+
+
+            document.getElementById("qty1").addEventListener("change", calculateTotal1);
+            document.getElementById("qty1").addEventListener("keyup", calculateTotal1);
+            document.getElementById("qty1").addEventListener("change", calculateSubTotal);
+            document.getElementById("qty1").addEventListener("keyup", calculateSubTotal);
+
+            document.getElementById("qty2").addEventListener("change", calculateTotal2);
+            document.getElementById("qty2").addEventListener("keyup", calculateTotal2);
+            document.getElementById("qty2").addEventListener("change", calculateSubTotal);
+            document.getElementById("qty2").addEventListener("keyup", calculateSubTotal);
+
+            document.getElementById("qty3").addEventListener("change", calculateTotal3);
+            document.getElementById("qty3").addEventListener("keyup", calculateTotal3);
+            document.getElementById("qty3").addEventListener("change", calculateSubTotal);
+            document.getElementById("qty3").addEventListener("keyup", calculateSubTotal);
+
+            document.getElementById("qty4").addEventListener("change", calculateTotal4);
+            document.getElementById("qty4").addEventListener("keyup", calculateTotal4);
+            document.getElementById("qty4").addEventListener("change", calculateSubTotal);
+            document.getElementById("qty4").addEventListener("keyup", calculateSubTotal);
+
+            document.getElementById("qty5").addEventListener("change", calculateTotal5);
+            document.getElementById("qty5").addEventListener("keyup", calculateTotal5);
+            document.getElementById("qty5").addEventListener("change", calculateSubTotal);
+            document.getElementById("qty5").addEventListener("keyup", calculateSubTotal);
+
+            document.getElementById("qty6").addEventListener("change", calculateTotal6);
+            document.getElementById("qty6").addEventListener("keyup", calculateTotal6);
+            document.getElementById("qty6").addEventListener("change", calculateSubTotal);
+            document.getElementById("qty6").addEventListener("keyup", calculateSubTotal);
+
+            document.getElementById("qty7").addEventListener("change", calculateTotal7);
+            document.getElementById("qty7").addEventListener("keyup", calculateTotal7);
+            document.getElementById("qty7").addEventListener("change", calculateSubTotal);
+            document.getElementById("qty7").addEventListener("keyup", calculateSubTotal);
+
+            document.getElementById("qty8").addEventListener("change", calculateTotal8);
+            document.getElementById("qty8").addEventListener("keyup", calculateTotal8);
+            document.getElementById("qty8").addEventListener("change", calculateSubTotal);
+            document.getElementById("qty8").addEventListener("keyup", calculateSubTotal);
+        </script>
+</body>
+
+<div class="footer">
+    <div class="icons">
+        <a href="contact.html"><i class="fa-brands fa-facebook "></i></a>
+        <a href="contact.html"><i class="fa-brands fa-facebook-messenger"></i></a>             <!--for footer-->
+        <a href="contact.html"><i class="fa-brands fa-instagram"></i></a>
+        <a href="contact.html"><i class="fa-brands fa-twitter"></i></a>
+
+    </div>
+    <div class="footnav">
+        <ul>
+            <a href="main.html">Home</a>
+            <a href="buy.html">New</a>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact us</a>
+            <a href="about.html">Our team</a>
+        </ul>
+    </div>
+    <div class="bottom">
+        <p>Copyright &copy;2023 designed by <span class="designer">Team CourseBinge</span></p>
+    </div>
+</div>
+</div>
+
+</html>
